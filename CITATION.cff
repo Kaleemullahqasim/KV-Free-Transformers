@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Key-Value-Free Transformers: Training Cache-Less Models via Residual Stream Stabilisation"
+abstract: "Training transformer decoders that never materialise a KV cache, by stabilising the residual stream."
+type: software
+authors:
+  - family-names: "Qasim"
+    given-names: "Kaleem Ullah"
+    orcid: "https://orcid.org/0000-0002-0102-3816"
+    affiliation: "Southwest Jiaotong University"
+  - family-names: "Zhang"
+    given-names: "Jiashu"
+    affiliation: "Southwest Jiaotong University"
+repository-code: "https://github.com/Kaleemullahqasim/KV-Free-Transformers"
+license: MIT
